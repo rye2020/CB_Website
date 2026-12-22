@@ -48,6 +48,11 @@ get_header("CBDocs" );
  <a href="http://www.scotiabank.com/ca/en/0,,3798,00.html" target="_blank" rel="noopener noreferrer">http://www.scotiabank.com/ca/en/0,,3798,00.html</a></td>
 </tr>
 <tr>
+     <td > Bawag PSK AG </td>
+     <td >
+ <a href="https://www.bawaggroup.com/resource/blob/135090/54ebf63b2074416b9ac5612cc5799fe4/bawag-1021139-821237-debt-issuance-programme-retail-data.pdf" target="_blank" rel="noopener noreferrer">https://www.bawaggroup.com/resource/blob/135090/54ebf63b2074416b9ac5612cc5799fe4/bawag-1021139-821237-debt-issuance-programme-retail-data.pdf</a></td>
+</tr>
+<tr>
      <td > Bayerische Landesbank </td>
      <td >
  <a href="http://www.bayernlb.com/internet/en/content/metanav/investor_relations/emis_3/dip_1/dip.jsp" target="_blank" rel="noopener noreferrer">http://www.bayernlb.com/internet/en/content/metanav/investor_relations/emis_3/dip_1/dip.jsp </a></td>
