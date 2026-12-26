@@ -50,7 +50,7 @@ get_header("CBDocs" );
 <tr>
      <td > Bawag PSK AG </td>
      <td >
- <a href="https://www.bawaggroup.com/resource/blob/135090/54ebf63b2074416b9ac5612cc5799fe4/bawag-1021139-821237-debt-issuance-programme-retail-data.pdf" target="_blank" rel="noopener noreferrer">https://www.bawaggroup.com/resource/blob/135090/54ebf63b2074416b9ac5612cc5799fe4/bawag-1021139-821237-debt-issuance-programme-retail-data.pdf</a></td>
+ <a href="https://www.bawaggroup.com/en/investor-relations/debt-investor/fundings/covered-bonds/mortgage-covered" target="_blank" rel="noopener noreferrer">https://www.bawaggroup.com/en/investor-relations/debt-investor/fundings/covered-bonds/mortgage-covered</a></td>
 </tr>
 <tr>
      <td > Bayerische Landesbank </td>
