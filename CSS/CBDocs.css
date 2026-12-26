@@ -136,7 +136,8 @@ table.t1USDI td {
 	border-top-style: solid;
 	border-color: grey;
 	border-width: 1px;
-	a { overflow-wrap: anywhere; word-break: break-all; 
-}
+	}
+
+table.t1USDI td a { overflow-wrap: anywhere; word-break: break-all; }
 
 /*! ---END FORMAT USD ISSUER URLS----*/
