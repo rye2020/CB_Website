@@ -61,7 +61,7 @@ get_header("CBDocs" ); ?>
         <td><a href="https://www.about.hsbc.ca/hsbc-in-canada/legislative-covered-bond-programme" target="_blank" rel="noopener noreferrer">HSBC Docs</a></td>
         <td><a href="https://www.laurentianbank.ca/en/about_lbc/my_investment/coveredbond.html" target="_blank" rel="noopener noreferrer">LBC Docs</a></td>          
         <td><a href="https://www.nbc.ca/about-us/investors/capital-debt/legislative-covered-bonds.html#" target="_blank" rel="noopener noreferrer">NBC Docs</a></td>
-         <td><a href="http://www.rbc.com/investorrelations/covered-bonds.html" target="_blank" rel="noopener noreferrer">RBC Docs</a></td>
+         <td><a href="https://www.rbc.com/investor-relations/covered-bonds.html#documents-content" target="_blank" rel="noopener noreferrer">RBC Docs</a></td>
          <td><a href="http://www.td.com/investor-relations/ir-homepage/debt-information/covered-bonds/coveredbonds-a.jsp" target="_blank" rel="noopener noreferrer">TD Docs</a></td>
          </tr>
 <!--------------EU/UK Prospectus------------------------------------------->
@@ -93,7 +93,7 @@ get_header("CBDocs" ); ?>
     <a href="http://www.rns-pdf.londonstockexchange.com/rns/8982L_1-2023-9-8.pdf" target="_blank" rel="noopener noreferrer">2023 UKLA</a></td>
 <!---RBC--------->
         <td>
-    <a href="http://www.rns-pdf.londonstockexchange.com/rns/4607H_1-2023-7-27.pdf" target="_blank" rel="noopener noreferrer">2023 UKLA</a></td>
+    <a href="https://www.rbc.com/investor-relations/_assets-custom/pdf/covered-bonds-Program/Prospectus-dated-July-9-2026.pdf" target="_blank" rel="noopener noreferrer">2026 UKLA</a></td>
 <!---TD--------->
         <td>
     <a href="http://www.rns-pdf.londonstockexchange.com/rns/6143E_1-2023-6-30.pdf" target="_blank" rel="noopener noreferrer">2023 UKLA</a></td>
