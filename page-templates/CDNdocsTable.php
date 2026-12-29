@@ -69,19 +69,19 @@ get_header("CBDocs" ); ?>
         <td >EU Prospectus</td>
 <!---BMO--------->
         <td>    
-    <a href="http://www.rns-pdf.londonstockexchange.com/rns/5716N_1-2023-9-25.pdf" target="_blank" rel="noopener noreferrer">2023 UKLA</a></td>
+    <a href="https://www.bmo.com/ir/files/F26%20Files/BMO%20CB%20Programme%202026%20-%20Base%20Prospectus%20(FINAL).pdf" target="_blank" rel="noopener noreferrer">2026 UKLA</a></td>
 <!---BNS--------->
         <td>
-    <a href="http://www.rns-pdf.londonstockexchange.com/rns/0189P_1-2023-10-6.pdf" target="_blank" rel="noopener noreferrer">2023 UKLA</a></td>
+    <a href="https://www.scotiabank.com/content/dam/scotiabank/canada/en/documents/BNS-CB-2026-Update-Base-Prospectus-2026-Update-Final.pdf" target="_blank" rel="noopener noreferrer">2026 UKLA</a></td>
 <!---CIBC--------->
         <td>
-    <a href="https://www.luxse.com/pdf-viewer/103729936" target="_blank" rel="noopener noreferrer">2023 CSSF</a></td>
+    <a href="https://www.cibc.com/content/dam/about_cibc/investor_relations/pdfs/debt_info/covered_bonds/legislative/prospectus/cibc-2014-cb-renewal-prospectus.pdf" target="_blank" rel="noopener noreferrer">2026 CSSF</a></td>
 <!---EQB---------->
         <td>
     <a href="https://eqb.investorroom.com/download/Prospectus+dated+29+September+2023.pdf" target="_blank" rel="noopener noreferrer">2023 ISE</a></td>
 <!---FCDQ--------->
         <td>
-    <a href="https://www.desjardins.com/ressources/pdf/d00-prospectus-19-12-2023-e.pdf?resVer=1703173959000" target="_blank" rel="noopener noreferrer">2023 ISE</a></td>
+    <a href="https://www.desjardins.com/ressources/pdf/d00-prospectus-19-12-2025-e.pdf?resVer=1766429805678" target="_blank" rel="noopener noreferrer">2025 ISE</a></td>
 <!---HSBC--------->
         <td>
     <a href="https://www.about.hsbc.ca/-/media/canada/en/hsbc-in-canada/legislative-covered-bond-programme/offering-documents/221219-fca-prospectus-dated-16-december-2022.pdf" target="_blank" rel="noopener noreferrer">2022 UKLA</a></td>
