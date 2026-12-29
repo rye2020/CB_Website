@@ -170,7 +170,7 @@ get_header("CBDocs" ); ?>
         <td>&bull;</td>       
         <td>&bull;</td>
         <td>&bull;</td>
-        <td><a href="http://www.sec.gov/divisions/corpfin/cf-noaction/2012/rbc051812-f3.htm" target="_blank" rel="noopener noreferrer">RBC N-A Letter</a></td>
+        <td><a href="https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/cmhc-051226" target="_blank" rel="noopener noreferrer">RBC N-A Letter</a></td>
         <td>&bull;</td>
         </tr>
 <!-------------SEC Registration Statements--------------------------->
@@ -198,7 +198,7 @@ get_header("CBDocs" ); ?>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
-        <td><a href="http://www.sec.gov/Archives/edgar/data/1000275/000121465915004996/0001214659-15-004996-index.htm" target="_blank" rel="noopener noreferrer">SEC Prospectus</a>
+        <td><a href="https://www.sec.gov/Archives/edgar/data/1000275/000119312526510693/0001193125-26-510693-index.htm" target="_blank" rel="noopener noreferrer">SEC Prospectus</a>
         <td>&bull;</td>
         </tr>
 
