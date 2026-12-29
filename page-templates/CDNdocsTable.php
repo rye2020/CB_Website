@@ -90,13 +90,13 @@ get_header("CBDocs" ); ?>
     <a href="https://www.laurentianbank.ca/sn_uploads/fck/pdf/CB-OS/LBC-20210426-Offering-Memorandum-with-exhibits.pdf" target="_blank" rel="noopener noreferrer">2021 CDN</a></td> 
 <!---NBC--------->
         <td>
-    <a href="http://www.rns-pdf.londonstockexchange.com/rns/8982L_1-2023-9-8.pdf" target="_blank" rel="noopener noreferrer">2023 UKLA</a></td>
+    <a href="https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/fonds-propres-et-dette/2026/lcb-first-supplementary-prospectus-4-september-2026.pdf" target="_blank" rel="noopener noreferrer">2026 UKLA</a></td>
 <!---RBC--------->
         <td>
     <a href="https://www.rbc.com/investor-relations/_assets-custom/pdf/covered-bonds-Program/Prospectus-dated-July-9-2026.pdf" target="_blank" rel="noopener noreferrer">2026 UKLA</a></td>
 <!---TD--------->
         <td>
-    <a href="http://www.rns-pdf.londonstockexchange.com/rns/6143E_1-2023-6-30.pdf" target="_blank" rel="noopener noreferrer">2023 UKLA</a></td>
+    <a href="https://www.td.com/content/dam/tdcom/canada/about-td/for-investors/investor-relations/fixed-income-investor/debt-information/lcbdocuments/pdf/offering-documents/2026-td-cbl-renewal-prospectus.pdf" target="_blank" rel="noopener noreferrer">2026 UKLA</a></td>
         </tr>
 <!---------------Listing ----------------------------------------------------->
      <tr>
