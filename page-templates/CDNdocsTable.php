@@ -198,7 +198,7 @@ get_header("CBDocs" ); ?>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
-        <td><a href="https://www.sec.gov/Archives/edgar/data/1000275/000119312526510693/0001193125-26-510693-index.htm" target="_blank" rel="noopener noreferrer">SEC Prospectus</a>
+        <td><a href="https://www.sec.gov/Archives/edgar/data/1000275/000119312526510693/d135762d424b3.htm" target="_blank" rel="noopener noreferrer">SEC Prospectus</a>
         <td>&bull;</td>
         </tr>
 
