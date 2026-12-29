@@ -227,7 +227,7 @@ get_header("CBDocs" ); ?>
         <td>&bull;</td> 
         <td>&bull;</td> 
         <td>&bull;</td>
-        <td><a href="https://www.sec.gov/edgar/browse/?CIK=1550369" target="_blank" rel="noopener noreferrer">Form 10-Ds etc</a></td>
+        <td><a href="https://www.sec.gov/edgar/browse/?CIK=1550369" target="_blank" rel="noopener noreferrer">EDGAR</a></td>
         <td>&bull;</td>
         </tr>
     
