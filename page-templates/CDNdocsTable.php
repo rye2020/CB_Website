@@ -238,5 +238,6 @@ get_header("CBDocs" ); ?>
 </table>
 </article>
 </div></div>
+</br></br>
 
 <?php get_footer(); ?>
