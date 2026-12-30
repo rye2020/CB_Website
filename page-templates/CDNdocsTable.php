@@ -44,7 +44,8 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.scotiabank.com/ca/en/0,,3798,00.html" target="_blank" rel="noopener noreferrer">BNS Web Site</a></td>
         <td><a href="https://www.cibc.com/en/about-cibc/investor-relations/debt-information/legislative-covered-bond.html" target="_blank" rel="noopener noreferrer">CIBC Web Site</a></td>
         <td><a href="https://eqbank.investorroom.com/covered-bonds-terms-of-access" target="_blank" rel="noopener noreferrer">EQB Web Site</a></td>
-        <td><a href="http://www.desjardins.com/ca/about-us/investor-relations/fixed-income-investors/ccd-covered-bonds/index.jsp" target="_blank" rel="noopener noreferrer">FCDQ Web Site</a></td>
+        <td></td>
+         <td><a href="http://www.desjardins.com/ca/about-us/investor-relations/fixed-income-investors/ccd-covered-bonds/index.jsp" target="_blank" rel="noopener noreferrer">FCDQ Web Site</a></td>
         <td><a href="https://www.about.hsbc.ca/hsbc-in-canada/legislative-covered-bond-programme" target="_blank" rel="noopener noreferrer">HSBC Web Site</a></td>
         <td><a href="https://lbcfg.ca/investors-centre/covered-bonds/" target="_blank" rel="noopener noreferrer">LBC Web Site</a></td>        
         <td><a href="https://www.nbc.ca/about-us/investors/capital-debt/legislative-covered-bonds.html#" target="_blank" rel="noopener noreferrer">NBC Web Site</a></td>
@@ -58,6 +59,7 @@ get_header("CBDocs" ); ?>
          <td><a href="http://www.scotiabank.com/ca/en/0,,7073,00.html" target="_blank" rel="noopener noreferrer">BNS Docs</a></td>
          <td><a href="https://www.cibc.com/ca/investor-relations/debt-info/legislative-covered-bond-program.html" target="_blank" rel="noopener noreferrer">CIBC Docs</a></td>
          <td><a href="https://eqbank.investorroom.com/monthly-report-2021" target="_blank" rel="noopener noreferrer">EQB Docs</a></td>
+         <td></td>
          <td><a href="http://www.desjardins.com/ca/about-us/investor-relations/fixed-income-investors/legislative-covered-bond-program/index.jsp#documentationProgramme" target="_blank" rel="noopener noreferrer">FCDQ Docs</a></td>
         <td><a href="https://www.about.hsbc.ca/hsbc-in-canada/legislative-covered-bond-programme" target="_blank" rel="noopener noreferrer">HSBC Docs</a></td>
         <td><a href="https://www.laurentianbank.ca/en/about_lbc/my_investment/coveredbond.html" target="_blank" rel="noopener noreferrer">LBC Docs</a></td>          
@@ -81,7 +83,8 @@ get_header("CBDocs" ); ?>
         <td>
     <a href="https://eqb.investorroom.com/download/Prospectus+dated+29+September+2023.pdf" target="_blank" rel="noopener noreferrer">2023 ISE</a></td>
 <!---FCDQ--------->
-        <td>
+        <td></td>
+         <td>
     <a href="https://www.desjardins.com/ressources/pdf/d00-prospectus-19-12-2025-e.pdf?resVer=1766429805678" target="_blank" rel="noopener noreferrer">2025 ISE</a></td>
 <!---HSBC--------->
         <td>
@@ -106,6 +109,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.londonstockexchange.com/exchange/news/market-news/market-news-home.html?nameCodeText=&searchType=searchForNameCode&nameCode=&text=&activatedFilters=true&newsSource=ALL&mostRead=&headlineCode=ONLY_EARNINGS_NEWS&headlineId=164&ftseIndex=&sectorCode=&rbDate=released&preDate=Today&newsPerPage=20" target="_blank" rel="noopener noreferrer">LSE</a></td> 
         <td><a href="https://www.bourse.lu/search" target="_blank" rel="noopener noreferrer">CSSF</a></td>
         <td><a href="https://live.euronext.com/en/product/bonds-detail/27078/overview" target="_blank" rel="noopener noreferrer">EuroNext</a></td>
+        <td></td>
         <td><a href="http://www.ise.ie/Market-Data-Announcements/Debt/Individual-Debt-Instrument-Data/?action=SEARCH&search_word=desjardin&x=0&y=0" target="_blank" rel="noopener noreferrer">ISE</a></td> 
         <td><a href="http://www.londonstockexchange.com/exchange/news/market-news/market-news-home.html?nameCodeText=&searchType=searchForNameCode&nameCode=&text=&activatedFilters=true&newsSource=ALL&mostRead=&headlineCode=ONLY_EARNINGS_NEWS&headlineId=164&ftseIndex=&sectorCode=&rbDate=released&preDate=Today&newsPerPage=20" target="_blank" rel="noopener noreferrer">LSE</a></td>
         <td></td> 
@@ -120,6 +124,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000009631&owner=include&count=40" target="_blank" rel="noopener noreferrer">BNS SEC Filings</a></td>
         <td><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045520&owner=exclude&count=40" target="_blank" rel="noopener noreferrer">CIBC SEC Filings</a></td>
         <td>&bull;</td>
+        <td></td>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
@@ -134,6 +139,7 @@ get_header("CBDocs" ); ?>
         <td><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&filenum=333-261476&owner=include&count=40" target="_blank" rel="noopener noreferrer">BNS Sr Debt</a></td>
         <td><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&filenum=333-273505&owner=exclude&count=40" target="_blank" rel="noopener noreferrer">CIBC Sr Debt</a></td>
         <td>&bull;</td>
+        <td></td>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
@@ -148,6 +154,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.scotiabank.com/ca/en/0,,917,00.html" target="_blank" rel="noopener noreferrer">BNS Annual Report</a></td>
         <td><a href="https://www.cibc.com/ca/investor-relations/annual-reports.html" target="_blank" rel="noopener noreferrer">CIBC Annual Report</a></td>
         <td><a href="https://eqb.investorroom.com/annual-reports?cat=107" target="_blank" rel="noopener noreferrer">EQB Annual Report</a></td>
+        <td></td>
         <td><a href="https://www.desjardins.com/ca/about-us/investor-relations/desjardins-group-annual-report/index.jsp" target="_blank" rel="noopener noreferrer">FCDQ Annual Report</a></td>
         <td><a href="https://www.hsbc.com/investors/results-and-announcements/all-reporting/subsidiaries?page=1&take=20" target="_blank" rel="noopener noreferrer">HSBC Annual Report</a></td>
         <td><a href="https://lbcfg.ca/investors-centre/" target="_blank" rel="noopener noreferrer">LBC Annual Report</a></td>
@@ -167,6 +174,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.sec.gov/divisions/corpfin/cf-noaction/2013/bankofnovascotia-053113-f3.htm" target="_blank" rel="noopener noreferrer">BNS N-A Letter</a></td>
         <td>&bull;</td>
         <td>&bull;</td>
+        <td></td>
         <td>&bull;</td>   
         <td>&bull;</td>       
         <td>&bull;</td>
@@ -181,6 +189,7 @@ get_header("CBDocs" ); ?>
         <td><a href="https://www.sec.gov/cgi-bin/browse-edgar?filenum=333-188984-01&action=getcompany" target="_blank" rel="noopener noreferrer">333-200089</a></td>
         <td>&bull;</td>
         <td>&bull;</td>
+        <td></td>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
@@ -195,6 +204,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.sec.gov/Archives/edgar/data/9631/000089109214006265/0000891092-14-006265-index.htm" target="_blank" rel="noopener noreferrer">SEC Prospectus</a></td>
         <td>&bull;</td>
         <td>&bull;</td>
+        <td></td>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
@@ -210,6 +220,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.sec.gov/cgi-bin/browse-edgar?CIK=0001581374&action=getcompany" target="_blank" rel="noopener noreferrer">Form 10-Ds etc</a></td>
         <td>&bull;</td>
         <td>&bull;</td>
+        <td></td>
         <td>&bull;</td> 
         <td>&bull;</td> 
         <td>&bull;</td> 
@@ -224,6 +235,7 @@ get_header("CBDocs" ); ?>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
+        <td></td>
         <td>&bull;</td> 
         <td>&bull;</td> 
         <td>&bull;</td> 
