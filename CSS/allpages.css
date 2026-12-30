@@ -219,6 +219,7 @@ ul.sub-menu {
 	width: 100%;
 	height: auto;
 	display: block;
+	text-align: left;
 }
 
 #access ul.sub-menu li a {
