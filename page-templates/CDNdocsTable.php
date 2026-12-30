@@ -21,7 +21,7 @@ get_header("CBDocs" ); ?>
 <article class="t1canadianCB">
 <!------------------------OFFERING DOCUMENTS---------------------------------------------->
 <h1 id="cdndocs">Canadian Covered Bond Documents</h1>
-<p><strong>Each Canadian issuer provides a copy of all program agreements and documents on its website.  A copy of each prospectus, offering materials for each offering, the various agreements that are part of the covered bond program, and copies of the monthly investor reports are available.</strong></p>
+<p><strong>Each Canadian issuer provides a copy of all program agreements and documents on its website.  A copy of each prospectus, offering materials for each offering, the various agreements that are part of the covered bond program, and copies of the monthly investor reports are available.  For LSE listings, information is also available at the <a href="https://data.fca.org.uk/#/nsm/nationalstoragemechanism" target="_blank" rel="noopener noreferrer">FCA storage faccility</a>.</strong></p>
 <table id="cdndocs">
     <tr style="text-align:center">
        <th>&nbsp;</th>
@@ -102,7 +102,7 @@ get_header("CBDocs" ); ?>
      <tr>
         <td >Listing</td>
         <td><a href="http://www.londonstockexchange.com/exchange/news/market-news/market-news-home.html?nameCodeText=&searchType=searchForNameCode&nameCode=&text=&activatedFilters=true&newsSource=ALL&mostRead=&headlineCode=ONLY_EARNINGS_NEWS&headlineId=164&ftseIndex=&sectorCode=&rbDate=released&preDate=Today&newsPerPage=20" target="_blank" rel="noopener noreferrer">LSE</a></td>  
-        <td><a href="http://www.londonstockexchange.com/exchange/news/market-news/market-news-home.html?nameCodeText=&searchType=searchForNameCode&nameCode=&text=&activatedFilters=true&newsSource=ALL&mostRead=&headlineCode=ONLY_EARNINGS_NEWS&headlineId=164&ftseIndex=&sectorCode=&rbDate=released&preDate=Today&newsPerPage=20" target="_blank" rel="noopener noreferrer">LSE or </a><a href="https://data.fca.org.uk/#/nsm/nationalstoragemechanism" target="_blank" rel="noopener noreferrer">FCA</a></td> 
+        <td><a href="http://www.londonstockexchange.com/exchange/news/market-news/market-news-home.html?nameCodeText=&searchType=searchForNameCode&nameCode=&text=&activatedFilters=true&newsSource=ALL&mostRead=&headlineCode=ONLY_EARNINGS_NEWS&headlineId=164&ftseIndex=&sectorCode=&rbDate=released&preDate=Today&newsPerPage=20" target="_blank" rel="noopener noreferrer">LSE</a></td> 
         <td><a href="https://www.bourse.lu/search" target="_blank" rel="noopener noreferrer">CSSF</a></td>
         <td><a href="https://live.euronext.com/en/product/bonds-detail/27078/overview" target="_blank" rel="noopener noreferrer">EuroNext</a></td>
         <td><a href="http://www.ise.ie/Market-Data-Announcements/Debt/Individual-Debt-Instrument-Data/?action=SEARCH&search_word=desjardin&x=0&y=0" target="_blank" rel="noopener noreferrer">ISE</a></td> 
