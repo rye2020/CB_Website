@@ -153,7 +153,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.scotiabank.com/ca/en/0,,917,00.html" target="_blank" rel="noopener noreferrer">BNS Annual Report</a></td>
         <td><a href="https://www.cibc.com/ca/investor-relations/annual-reports.html" target="_blank" rel="noopener noreferrer">CIBC Annual Report</a></td>
         <td><a href="https://eqb.investorroom.com/annual-reports?cat=107" target="_blank" rel="noopener noreferrer">EQB Annual Report</a></td>
-        <td></td>
+        <td><a href="https://www.fairstonebank.ca/content/dam/fsbank/pdfs/covered-bonds/FBOC%20FS%20Q4%202025.pdf?t=loans&c=Finance%25252525252525252520101&locale=fr_US" target="_blank" rel="noopener noreferrer">FBC Annual Report</a></td>
         <td><a href="https://www.desjardins.com/ca/about-us/investor-relations/desjardins-group-annual-report/index.jsp" target="_blank" rel="noopener noreferrer">FCDQ Annual Report</a></td>
         <td><a href="https://www.hsbc.com/investors/results-and-announcements/all-reporting/subsidiaries?page=1&take=20" target="_blank" rel="noopener noreferrer">HSBC Annual Report</a></td>
         <td><a href="https://lbcfg.ca/investors-centre/" target="_blank" rel="noopener noreferrer">LBC Annual Report</a></td>
