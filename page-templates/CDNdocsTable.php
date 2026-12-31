@@ -44,8 +44,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.scotiabank.com/ca/en/0,,3798,00.html" target="_blank" rel="noopener noreferrer">BNS Web Site</a></td>
         <td><a href="https://www.cibc.com/en/about-cibc/investor-relations/debt-information/legislative-covered-bond.html" target="_blank" rel="noopener noreferrer">CIBC Web Site</a></td>
         <td><a href="https://eqbank.investorroom.com/covered-bonds-terms-of-access" target="_blank" rel="noopener noreferrer">EQB Web Site</a></td>
-        <td></td>
-         <td><a href="http://www.desjardins.com/ca/about-us/investor-relations/fixed-income-investors/ccd-covered-bonds/index.jsp" target="_blank" rel="noopener noreferrer">FCDQ Web Site</a></td>
+        <td><a href="https://www.fairstonebank.ca/en/covered-bonds" target="_blank" rel="noopener noreferrer">FBC Web Site</a></td></td>
         <td><a href="https://www.about.hsbc.ca/hsbc-in-canada/legislative-covered-bond-programme" target="_blank" rel="noopener noreferrer">HSBC Web Site</a></td>
         <td><a href="https://lbcfg.ca/investors-centre/covered-bonds/" target="_blank" rel="noopener noreferrer">LBC Web Site</a></td>        
         <td><a href="https://www.nbc.ca/about-us/investors/capital-debt/legislative-covered-bonds.html#" target="_blank" rel="noopener noreferrer">NBC Web Site</a></td>
@@ -59,7 +58,7 @@ get_header("CBDocs" ); ?>
          <td><a href="http://www.scotiabank.com/ca/en/0,,7073,00.html" target="_blank" rel="noopener noreferrer">BNS Docs</a></td>
          <td><a href="https://www.cibc.com/ca/investor-relations/debt-info/legislative-covered-bond-program.html" target="_blank" rel="noopener noreferrer">CIBC Docs</a></td>
          <td><a href="https://eqbank.investorroom.com/monthly-report-2021" target="_blank" rel="noopener noreferrer">EQB Docs</a></td>
-         <td></td>
+         <td><a href="https://www.fairstonebank.ca/en/covered-bonds#covered-bonds-ecf78d10df-item-3755a6877e-tab"target="_blank" rel="noopener noreferrer">FBC Docs</a></td>
          <td><a href="http://www.desjardins.com/ca/about-us/investor-relations/fixed-income-investors/legislative-covered-bond-program/index.jsp#documentationProgramme" target="_blank" rel="noopener noreferrer">FCDQ Docs</a></td>
         <td><a href="https://www.about.hsbc.ca/hsbc-in-canada/legislative-covered-bond-programme" target="_blank" rel="noopener noreferrer">HSBC Docs</a></td>
         <td><a href="https://www.laurentianbank.ca/en/about_lbc/my_investment/coveredbond.html" target="_blank" rel="noopener noreferrer">LBC Docs</a></td>          
@@ -83,7 +82,8 @@ get_header("CBDocs" ); ?>
         <td>
     <a href="https://eqb.investorroom.com/download/Prospectus+dated+29+September+2023.pdf" target="_blank" rel="noopener noreferrer">2023 ISE</a></td>
 <!---FCDQ--------->
-        <td></td>
+        <td><a href="</td>
+        <td><a href="https://www.fairstonebank.ca/en/covered-bonds#covered-bonds-ecf78d10df-item-3755a6877e-tab" target="_blank" rel="noopener noreferrer">2026 LSE</a></td>
          <td>
     <a href="https://www.desjardins.com/ressources/pdf/d00-prospectus-19-12-2025-e.pdf?resVer=1766429805678" target="_blank" rel="noopener noreferrer">2025 ISE</a></td>
 <!---HSBC--------->
