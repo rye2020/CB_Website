@@ -44,7 +44,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.scotiabank.com/ca/en/0,,3798,00.html" target="_blank" rel="noopener noreferrer">BNS Web Site</a></td>
         <td><a href="https://www.cibc.com/en/about-cibc/investor-relations/debt-information/legislative-covered-bond.html" target="_blank" rel="noopener noreferrer">CIBC Web Site</a></td>
         <td><a href="https://eqbank.investorroom.com/covered-bonds-terms-of-access" target="_blank" rel="noopener noreferrer">EQB Web Site</a></td>
-        <td><a href="https://www.fairstonebank.ca/en/covered-bonds" target="_blank" rel="noopener noreferrer">FBC Web Site</a></td></td>
+        <td><a href="https://www.fairstonebank.ca/en/covered-bonds" target="_blank" rel="noopener noreferrer">FBC Web Site</a></td>
         <td><a href="https://www.desjardins.com/qc/en/about-us/investor-relations/fixed-income-investors/covered-bonds.html" target="_blank" rel="noopener noreferrer">FCDQ Web Site</a></td>
         <td><a href="https://www.about.hsbc.ca/hsbc-in-canada/legislative-covered-bond-programme" target="_blank" rel="noopener noreferrer">HSBC Web Site</a></td>
         <td><a href="https://lbcfg.ca/investors-centre/covered-bonds/" target="_blank" rel="noopener noreferrer">LBC Web Site</a></td>        
