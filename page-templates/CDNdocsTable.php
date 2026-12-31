@@ -108,7 +108,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.londonstockexchange.com/exchange/news/market-news/market-news-home.html?nameCodeText=&searchType=searchForNameCode&nameCode=&text=&activatedFilters=true&newsSource=ALL&mostRead=&headlineCode=ONLY_EARNINGS_NEWS&headlineId=164&ftseIndex=&sectorCode=&rbDate=released&preDate=Today&newsPerPage=20" target="_blank" rel="noopener noreferrer">LSE</a></td> 
         <td><a href="https://www.bourse.lu/search" target="_blank" rel="noopener noreferrer">CSSF</a></td>
         <td><a href="https://live.euronext.com/en/product/bonds-detail/27078/overview" target="_blank" rel="noopener noreferrer">EuroNext</a></td>
-        <td><a href="https://live.euronext.com/en/product/bonds-detail/27078/overview" target="_blank" rel="noopener noreferrer">LSE</a></td>
+        <td><a href="https://live.euronext.com/en/product/bonds-detail/27078/overview" target="_blank" rel="noopener noreferrer">Euronext</a></td>
         <td><a href="http://www.ise.ie/Market-Data-Announcements/Debt/Individual-Debt-Instrument-Data/?action=SEARCH&search_word=desjardin&x=0&y=0" target="_blank" rel="noopener noreferrer">ISE</a></td> 
         <td><a href="http://www.londonstockexchange.com/exchange/news/market-news/market-news-home.html?nameCodeText=&searchType=searchForNameCode&nameCode=&text=&activatedFilters=true&newsSource=ALL&mostRead=&headlineCode=ONLY_EARNINGS_NEWS&headlineId=164&ftseIndex=&sectorCode=&rbDate=released&preDate=Today&newsPerPage=20" target="_blank" rel="noopener noreferrer">LSE</a></td>
         <td></td> 
