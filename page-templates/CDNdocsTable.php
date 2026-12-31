@@ -82,7 +82,6 @@ get_header("CBDocs" ); ?>
         <td>
     <a href="https://eqb.investorroom.com/download/Prospectus+dated+29+September+2023.pdf" target="_blank" rel="noopener noreferrer">2023 ISE</a></td>
 <!---FCDQ--------->
-        <td><a href="</td>
         <td><a href="https://www.fairstonebank.ca/en/covered-bonds#covered-bonds-ecf78d10df-item-3755a6877e-tab" target="_blank" rel="noopener noreferrer">2026 LSE</a></td>
          <td>
     <a href="https://www.desjardins.com/ressources/pdf/d00-prospectus-19-12-2025-e.pdf?resVer=1766429805678" target="_blank" rel="noopener noreferrer">2025 ISE</a></td>
@@ -109,7 +108,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.londonstockexchange.com/exchange/news/market-news/market-news-home.html?nameCodeText=&searchType=searchForNameCode&nameCode=&text=&activatedFilters=true&newsSource=ALL&mostRead=&headlineCode=ONLY_EARNINGS_NEWS&headlineId=164&ftseIndex=&sectorCode=&rbDate=released&preDate=Today&newsPerPage=20" target="_blank" rel="noopener noreferrer">LSE</a></td> 
         <td><a href="https://www.bourse.lu/search" target="_blank" rel="noopener noreferrer">CSSF</a></td>
         <td><a href="https://live.euronext.com/en/product/bonds-detail/27078/overview" target="_blank" rel="noopener noreferrer">EuroNext</a></td>
-        <td></td>
+        <td><a href="http://www.londonstockexchange.com/exchange/news/market-news/market-news-home.html?nameCodeText=&searchType=searchForNameCode&nameCode=&text=&activatedFilters=true&newsSource=ALL&mostRead=&headlineCode=ONLY_EARNINGS_NEWS&headlineId=164&ftseIndex=&sectorCode=&rbDate=released&preDate=Today&newsPerPage=20" target="_blank" rel="noopener noreferrer">LSE</a></td>
         <td><a href="http://www.ise.ie/Market-Data-Announcements/Debt/Individual-Debt-Instrument-Data/?action=SEARCH&search_word=desjardin&x=0&y=0" target="_blank" rel="noopener noreferrer">ISE</a></td> 
         <td><a href="http://www.londonstockexchange.com/exchange/news/market-news/market-news-home.html?nameCodeText=&searchType=searchForNameCode&nameCode=&text=&activatedFilters=true&newsSource=ALL&mostRead=&headlineCode=ONLY_EARNINGS_NEWS&headlineId=164&ftseIndex=&sectorCode=&rbDate=released&preDate=Today&newsPerPage=20" target="_blank" rel="noopener noreferrer">LSE</a></td>
         <td></td> 
@@ -124,7 +123,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000009631&owner=include&count=40" target="_blank" rel="noopener noreferrer">BNS SEC Filings</a></td>
         <td><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045520&owner=exclude&count=40" target="_blank" rel="noopener noreferrer">CIBC SEC Filings</a></td>
         <td>&bull;</td>
-        <td></td>
+        <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
@@ -139,7 +138,7 @@ get_header("CBDocs" ); ?>
         <td><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&filenum=333-261476&owner=include&count=40" target="_blank" rel="noopener noreferrer">BNS Sr Debt</a></td>
         <td><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&filenum=333-273505&owner=exclude&count=40" target="_blank" rel="noopener noreferrer">CIBC Sr Debt</a></td>
         <td>&bull;</td>
-        <td></td>
+        <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
