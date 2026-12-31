@@ -82,7 +82,7 @@ get_header("CBDocs" ); ?>
         <td>
     <a href="https://eqb.investorroom.com/download/Prospectus+dated+29+September+2023.pdf" target="_blank" rel="noopener noreferrer">2023 ISE</a></td>
 <!---FCDQ--------->
-        <td><a href="https://www.fairstonebank.ca/en/covered-bonds#covered-bonds-ecf78d10df-item-3755a6877e-tab" target="_blank" rel="noopener noreferrer">2026 LSE</a></td>
+        <td><a href="https://www.fairstonebank.ca/en/covered-bonds#covered-bonds-ecf78d10df-item-3755a6877e-tab" target="_blank" rel="noopener noreferrer">2026 ISE</a></td>
          <td>
     <a href="https://www.desjardins.com/ressources/pdf/d00-prospectus-19-12-2025-e.pdf?resVer=1766429805678" target="_blank" rel="noopener noreferrer">2025 ISE</a></td>
 <!---HSBC--------->
@@ -173,7 +173,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.sec.gov/divisions/corpfin/cf-noaction/2013/bankofnovascotia-053113-f3.htm" target="_blank" rel="noopener noreferrer">BNS N-A Letter</a></td>
         <td>&bull;</td>
         <td>&bull;</td>
-        <td></td>
+        <td>&bull;</td>
         <td>&bull;</td>   
         <td>&bull;</td>       
         <td>&bull;</td>
@@ -188,7 +188,7 @@ get_header("CBDocs" ); ?>
         <td><a href="https://www.sec.gov/cgi-bin/browse-edgar?filenum=333-188984-01&action=getcompany" target="_blank" rel="noopener noreferrer">333-200089</a></td>
         <td>&bull;</td>
         <td>&bull;</td>
-        <td></td>
+        <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
@@ -203,7 +203,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.sec.gov/Archives/edgar/data/9631/000089109214006265/0000891092-14-006265-index.htm" target="_blank" rel="noopener noreferrer">SEC Prospectus</a></td>
         <td>&bull;</td>
         <td>&bull;</td>
-        <td></td>
+        <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
@@ -219,7 +219,7 @@ get_header("CBDocs" ); ?>
         <td><a href="http://www.sec.gov/cgi-bin/browse-edgar?CIK=0001581374&action=getcompany" target="_blank" rel="noopener noreferrer">Form 10-Ds etc</a></td>
         <td>&bull;</td>
         <td>&bull;</td>
-        <td></td>
+        <td>&bull;</td>
         <td>&bull;</td> 
         <td>&bull;</td> 
         <td>&bull;</td> 
@@ -234,7 +234,7 @@ get_header("CBDocs" ); ?>
         <td>&bull;</td>
         <td>&bull;</td>
         <td>&bull;</td>
-        <td></td>
+        <td>&bull;</td>
         <td>&bull;</td> 
         <td>&bull;</td> 
         <td>&bull;</td> 
