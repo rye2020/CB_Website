@@ -123,7 +123,7 @@ get_header("CBDocs" );
 	<tr>
      <td > Fairstone Bank of Canada </td>
      <td >
- <a href="https://www.fairstonebank.ca/en/covered-bonds" target="_blank" rel="noopener noreferrer">https://eqbank.investorroom.com/covered-bonds-terms-of-access</a></td>
+ <a href="https://www.fairstonebank.ca/en/covered-bonds" target="_blank" rel="noopener noreferrer">https://www.fairstonebank.ca/en/covered-bonds</a></td>
 </tr>
 <tr>
      <td > Helaba </td>
