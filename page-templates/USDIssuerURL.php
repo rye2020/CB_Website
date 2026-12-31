@@ -120,6 +120,11 @@ get_header("CBDocs" );
      <td >
  <a href="https://eqbank.investorroom.com/covered-bonds-terms-of-access" target="_blank" rel="noopener noreferrer">https://eqbank.investorroom.com/covered-bonds-terms-of-access</a></td>
 </tr>
+	<tr>
+     <td > Fairstone Bank of Canada </td>
+     <td >
+ <a href="https://www.fairstonebank.ca/en/covered-bonds" target="_blank" rel="noopener noreferrer">https://eqbank.investorroom.com/covered-bonds-terms-of-access</a></td>
+</tr>
 <tr>
      <td > Helaba </td>
      <td >
