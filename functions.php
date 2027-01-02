@@ -599,3 +599,9 @@ function custom_gallery_css()
     </style>';
 }
 add_action('wp_head', 'custom_gallery_css');
+
+// for Block editor - add tags to pages
+function add_tags_to_pages() {
+    register_taxonomy_for_object_type( 'post_tag', 'page' );
+}
+add_action( 'init', 'add_tags_to_pages' );
